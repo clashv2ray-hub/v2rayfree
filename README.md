@@ -18,10 +18,10 @@
 
 | 机场名称 | 地址 |  | 最便宜订阅 | 按流量购买 |
 | :-- | :-- | :-- | :-- | :-- |
-| [88云加速](https://www.8891888.xyz/#/register?code=n4KLfZJb) | [点击进入](https://www.8891888.xyz/#/register?code=n4KLfZJb) |  	 | 10元 200G/月 | ✔支持 |
+| [88云加速](https://www.8891888.xyz/#/register?code=n4KLfZJb) | [点击进入](https://www.8891888.xyz/#/register?code=n4KLfZJb) |  	 | 10元 200G/月 | |
 | [星辰vpn](https://c.kilxs.cn/#/register?code=jWv0CnPO) | [点击进入](https://c.kilxs.cn/#/register?code=jWv0CnPO) |  | 9.9元 140G/月 |  |
 | [狗狗加速器](https://www.dginv.click/#/register?code=yi5aid0d) | [点击进入](https://www.dginv.click/#/register?code=yi5aid0d) |  | 9.9元 140G/月 |  |
-| [快猫](https://www.8891888.xyz/#/register?code=9xg6G0AV) | [点击进入](https://www.8891888.xyz/#/register?code=9xg6G0AV) |  | 10元 100G/月 | ✔支持 |
+| [快猫](https://www.8891888.xyz/#/register?code=9xg6G0AV) | [点击进入](https://www.8891888.xyz/#/register?code=9xg6G0AV) |  | 10元 100G/月 | |
 | [西游云](https://e.xiyou666.xyz/?code=2mVFWPT1) | [点击进入](https://e.xiyou666.xyz/?code=2mVFWPT1) |  | 9元 120G/月 |  |
 | [稳连云](https://www.8891888.xyz/#/register?code=tsTYVbC0) | [点击进入](https://www.8891888.xyz/#/register?code=tsTYVbC0) |  | 7元 100G/月 |  |
 | [轻云](https://qingyun.world/#/register?code=C5zOLvph) | [轻云](https://qingyun.world/#/register?code=C5zOLvph) |  | 12元 100G/月 |  |
